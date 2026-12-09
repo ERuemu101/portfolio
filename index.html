@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ogheneruemu Ejegbavwo · Mechanical Engineer</title>
-<meta name="description" content="Ogheneruemu Peter Ejegbavwo: mechanical engineer interested in Bayesian networks for engineering design, and in the design and manufacture of solar-powered UAVs.">
+<meta name="description" content="Ogheneruemu Peter Ejegbavwo: mechanical engineer interested in Bayesian networks for engineering design, and in the design and manufacture of solar-powered UAVs">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');</script>
@@ -83,19 +83,20 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
       <h1>Ogheneruemu Peter Ejegbavwo</h1>
       <p class="subtitle">Mechanical engineer · Bayesian networks for engineering design</p>
 
-      <p>I am a mechanical engineer from Nigeria. I am interested in how probabilistic graphical models, especially Bayesian networks, can help engineers make design decisions when the information they have is limited or uncertain. I graduated with First-Class Honours from the University of Ibadan. For my final year project, I designed and built a small solar-powered aircraft (a low-altitude long-endurance, or LALE, UAV) from off-the-shelf parts and locally available materials.</p>
-      <p>That project taught me a lot. I learned how much a design depends on the parts you can actually buy, and how hard it is to turn a design on paper into a real aircraft. Building it was my biggest hurdle, and it is why I am interested in manufacturing as well as design. When I later went back over the project, I also saw how a sizing method that runs only once, without checking back, can miss problems.</p>
+      <p>I am a mechanical engineer from Nigeria. I am interested in aerospace design and manufacturing in general, and how probabilistic graphical models, especially Bayesian networks, can help engineers make design decisions when the information they have is limited or uncertain. I graduated with First-Class Honours from the University of Ibadan. For my final year project, I designed and built a small solar-powered aircraft (a low-altitude long-endurance, or LALE, UAV) from off-the-shelf parts and locally available materials.</p>
+      <p>That project taught me a lot. I learned how much a design depends on the parts you can actually buy, and how hard it is to turn a design on paper into a real aircraft. Building it was my biggest hurdle, and it is why I am interested in manufacturing as well as design. Looking back at the project, I also saw the importance of iteration in a sizing method. I had run mine only once, so later results never fed back into earlier choices, and problems with the weight, power and balance went unnoticed.</p>
       <p>Since 2024, I have been working remotely on Bayesian networks for creating synthetic populations in regions with little data, now with Dr Grace Kagho (ETH Zurich). This led to a co-authored paper at the 17th World Conference on Transport Research (WCTR 2026). I am now looking for a postgraduate research position where I can bring these interests together: <a href="#research">using Bayesian networks to support design under uncertainty</a>.</p>
       <p>Alongside research, I work at the Nigeria Revenue Service, where I build Python tools and AI agents that make audit work faster.</p>
 
       <h2>Research interests</h2>
-      <span class="tag">Probabilistic graphical models</span>
-      <span class="tag">Bayesian networks</span>
-      <span class="tag">Design under uncertainty</span>
-      <span class="tag">Aircraft conceptual design</span>
+      <span class="tag">Aerospace Vehicle Design and Manufacturing</span>
+      <span class="tag">Multidisciplinary Design Analysis and Optimization</span>
+      <span class="tag">Applied Aerodynamics</span>
+      <span class="tag">Probabilistic Graphical Models (Bayesian networks)</span>
+      <span class="tag">Design under Uncertainty</span>
+      <span class="tag">Design for Manufacturing</span>
+      <span class="tag">Simulation-Based Design</span>
       <span class="tag">Solar-powered UAVs</span>
-      <span class="tag">Design and manufacturing</span>
-      <span class="tag">MDO</span>
 
       <h2>Education</h2>
       <div class="entry">
@@ -120,7 +121,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
       <div class="card">
         <p class="small" style="margin:0">Featured project</p>
         <h3 style="margin:4px 0 6px">A solar-powered LALE UAV, and what reviewing it taught me</h3>
-        <p style="margin:0">A small solar aircraft with a 2.7 m wingspan, sized around a limited number of solar cells for the worst month of the year. Looking back at the work later, I corrected the endurance estimate, found where the build and the balance went wrong, and wrote a revised design method. <a href="#projects">Read the write-up →</a></p>
+        <p style="margin:0">A small solar aircraft with a 2.7 m wingspan, sized around a limited number of solar cells for the worst month of the year. Returning back to the project, I corrected the endurance estimate, found where the build and the balance went wrong, and wrote a revised design method. <a href="#projects">Read the write-up →</a></p>
       </div>
     </section>
 
@@ -129,32 +130,32 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
       <h1>Research</h1>
       <p class="subtitle">Probabilistic graphical models applied to engineering design</p>
 
-      <p>Most of a design's performance and cost is decided early, when the information is most limited. Probabilistic graphical models describe a design as a network of linked, uncertain quantities. This lets a designer combine physics equations with limited data and expert judgement, ask backward questions such as "which designs are most likely to meet this requirement?", and see which links matter most. I want to apply these models to design, starting with small solar-powered aircraft.</p>
+      <p>Most of a design's performance and cost are decided early, when the information is most limited. Probabilistic graphical models can be used to describe a design as a network of linked, uncertain quantities. This lets a designer combine physics equations with limited data and expert judgement, ask backward questions such as "Which designs are most likely to meet this requirement?", and see which links matter most. I want to apply these models to design, starting with small solar-powered aircraft.</p>
 
-      <h2>Proposed research: Bayesian networks for catalog-based UAV design</h2>
+      <h2>Proposed research: Bayesian networks for catalogue-based UAV design</h2>
       <p>Classic conceptual design gives exact "best" values, such as a particular battery capacity or motor rating, that often do not exist on the market. When an aircraft is built from commercial off-the-shelf (COTS) parts, as mine was, the designer has to choose from a list of real parts instead. The choices become separate options rather than smooth values, and the numbers on the datasheets are not always reliable.</p>
       <p><strong>Research question:</strong> How can a Bayesian network combine sizing equations with uncertain, off-the-shelf component data to help decide which parts to use in a small solar-powered UAV?</p>
       <h3>Objectives</h3>
       <ol>
-        <li>Write down a catalog-based design process that combines aircraft sizing, adapted solar (PV) sizing and the selection of off-the-shelf parts.</li>
+        <li>Write down a catalogue-based design process that combines aircraft sizing, adapted solar (PV) sizing and the selection of off-the-shelf parts.</li>
         <li>Build a Bayesian network over this process, with the part choices as inputs and performance, such as endurance, as outputs.</li>
         <li>Use the network backwards to find the combinations of parts most likely to meet a requirement, and the quantities that matter most.</li>
-        <li>Compare the results with the usual approach of sizing first and then picking the nearest part from a catalog, using Monte Carlo simulation.</li>
+        <li>Compare the results with the usual approach of sizing first and then picking the nearest part from a catalogue, using Monte Carlo simulation.</li>
       </ol>
       <h3>Why Bayesian networks</h3>
       <ul>
-        <li><strong>Separate choices:</strong> a list of catalog parts fits naturally into a Bayesian network.</li>
-        <li><strong>Backward reasoning:</strong> the network can answer "which parts most likely give the endurance I need?"</li>
+        <li><strong>Separate choices:</strong> a list of catalogue parts fits naturally into a Bayesian network.</li>
+        <li><strong>Backward reasoning:</strong> the network can answer "Which parts most likely give the endurance I need?"</li>
         <li><strong>Limited data:</strong> it can combine a small amount of data with expert knowledge.</li>
         <li><strong>Easy to read:</strong> it shows which links drive the risk in a design.</li>
       </ul>
       <h3>Approach</h3>
       <p>The physics comes from my <a href="#projects">revised sizing method</a>, which writes every step of the sizing (requirements, wing geometry, mass, aerodynamics, propulsion, solar energy and battery charge) as clear equations. Those equations give the structure of the network. A database of solar cells, batteries, motors and propellers, with ranges on their datasheet values, supplies the part choices. I plan to build the network in Python using pgmpy, with a case study under Nigerian sunlight conditions.</p>
 
-      <h2>Related planned work</h2>
+     <h2>Related planned work</h2>
       <div class="card">
-        <h3>The cost of sizing in one pass</h3>
-        <p>My 2023 aircraft was sized in a single pass, with no checking back. This study asks how much endurance and mass a one-pass method loses compared with a method that repeats until everything agrees, and with full multidisciplinary design optimisation (MDO), and when the simple method is good enough. It would run all three on the same problem (MDO in OpenMDAO), check them against published aircraft such as Sky-Sailor and AtlantikSolar, and use Monte Carlo sampling over the least certain inputs to see how reliable each design is.</p>
+        <h3>How close does an iterative sizing method come to full optimisation?</h3>
+        <p>My 2023 aircraft was sized in a single pass, with no checking back. I have since revised the method so that it repeats in a closed loop until the numbers agree, following the discrete, iterative approach described by Noth. This study asks how close the revised method's designs come to those from full multidisciplinary design optimisation (MDO), and when the simpler method is good enough. It would run both methods on the same problem (MDO in OpenMDAO), check them against published aircraft such as Sky-Sailor and AtlantikSolar, and use Monte Carlo sampling over the least certain inputs to see how reliable each design is. The 2023 single-pass result gives a baseline for how much the iteration itself gains.</p>
         <p class="small" style="margin:0">A first step is a dataset of published small solar UAVs and electric gliders, to test how well wing cube loading predicts their mass.</p>
       </div>
 
@@ -181,7 +182,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
       <h1>A solar-powered LALE UAV: the 2023 build and a later review</h1>
       <p class="subtitle">Final year project · University of Ibadan · 2022 – 2023 · Supervisor: Dr Moses Omolayo Petinrin</p>
 
-      <p>This page describes my final year project and a review I did of it later. It is a record of what I did, what I found when I looked back, and what I would carry into future work. Some of what I found changes part of what I concluded in 2023, so the 2023 numbers are labelled as original estimates and the corrected values are given separately.</p>
+      <p>This page describes my final year project and a review I did of it later. It is a record of what I did, what I found when I reviewed the work, and what I would carry into future work. Some of what I found changes part of what I concluded in 2023, so the 2023 numbers are labelled as original estimates and the corrected values are given separately.</p>
 
       <figure>
         <img src="images/uav-render.jpg" alt="Rendered view of the solar UAV" onerror="this.closest('figure').remove()">
@@ -234,7 +235,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
       <h2>Flight test</h2>
       <p>The first flight test was meant as a preliminary check, to see whether the build was heading in the right direction. I left the solar cells and the MPPT (the solar charge controller) off to protect them. I was also having trouble getting the Matek flight controller to work with the aircraft at the time, so I bypassed it, connected the servos and battery straight to the SIYI radio receiver, and flew by hand control. This meant there was no autopilot and no flight logs. Before launch, the aircraft tipped tail-down when I balanced it by hand under the wing, so I added an aluminium rod of up to about 130 g in the nose. When I launched it by hand, it nosedived.</p>
       <p>The crashes damaged the airframe, and the tail boom, which I had not been able to attach firmly, made repairs and further tests harder still. I did not have the resources to build a second airframe, so the aircraft never flew with the solar system fitted. Turning the design into a real aircraft was my biggest hurdle, and without a second build there was no chance to learn from the first test and try again.</p>
-      <p>Looking back, I can see the likely reason for the nosedive. I had checked the balance of the whole aircraft in XFLR5 for the planned weights, and it was sound. The neutral point was at 74% of the chord and the centre of gravity at 43%, giving a static margin of about 31%. It would fly steadily at about 8.9 m/s, close to my planned cruise speed of 8.5 m/s. This was about twice as stable as usual, but it worked. What I did not do was carry this through to the full aircraft I actually flew. The flown aircraft was different from the model: the solar parts were off, the flight controller was bypassed and nose weight was added, and I did not work out how these changes moved the balance. I balanced it by hand at a point under the wing that I did not measure. If that point was near the common rule of thumb of 25–33% of the chord, which does not allow for this aircraft's unusually large tail, the plane ended up nose-heavy, with its centre of gravity too far forward. It would then have wanted to fly at roughly 10–11 m/s, faster than a hand launch of 6–8 m/s, so it would dip its nose to pick up speed. The extra weight also made the motor work harder, and a tail that could wobble could not hold the angle the design depended on. The centre of gravity was not measured and no flight logs exist, so this remains the most likely explanation rather than a confirmed one.</p>
+      <p>Looking back, I can see the likely reason for the nosedive. I had checked the balance of the whole aircraft in XFLR5 for the planned weights, and it was sound. The neutral point was at 74% of the chord and the centre of gravity at 43%, giving a static margin of about 31%. It would fly steadily at about 8.9 m/s, close to my planned cruise speed of 8.5 m/s. This was about twice as stable as usual, but it worked. What I did not do was carry this through to the full aircraft I actually flew. The flown aircraft was different from the model: the solar parts were off, the flight controller was bypassed, and nose weight was added, and I did not work out how these changes moved the balance. I balanced it by hand at a point under the wing that I did not measure. If that point was near the common rule of thumb of 25–33% of the chord, which does not allow for this aircraft's unusually large tail, the plane ended up nose-heavy, with its centre of gravity too far forward. It would then have wanted to fly at roughly 10–11 m/s, faster than a hand launch of 6–8 m/s, so it would dip its nose to pick up speed. The extra weight also made the motor work harder, and a tail that could wobble could not hold the angle the design depended on. The centre of gravity was not measured, and no flight logs exist, so this remains the most likely explanation rather than a confirmed one.</p>
 
       <figure>
         <img src="images/flight-test.jpg" alt="Hand launch of the solar UAV during flight testing" onerror="this.closest('figure').remove()">
@@ -242,7 +243,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
       </figure>
 
       <h2>Looking back: what I got wrong</h2>
-      <p>Later, I went back over every step of the thesis. These are the main issues I found, and how the revised method deals with each one.</p>
+      <p>Reviewing the thesis, these are the main issues I found, and how the revised method deals with each one.</p>
       <table>
         <tr><th>Issue</th><th>What happened</th><th>Revised approach</th></tr>
         <tr><td>Sizing done in one pass</td><td>Results never fed back into earlier choices.</td><td>A loop that repeats until the weight settles and every check passes, as in Noth's step-by-step method.</td></tr>
