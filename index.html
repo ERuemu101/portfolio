@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ogheneruemu Ejegbavwo · Mechanical Engineer</title>
-<meta name="description" content="Ogheneruemu Peter Ejegbavwo: mechanical engineer interested in Bayesian networks for engineering design, and in the design and manufacture of solar-powered UAVs">
+<meta name="description" content="Ogheneruemu Peter Ejegbavwo: mechanical engineer interested in Bayesian networks for engineering design, and in the design and manufacture of solar-powered UAVs.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');</script>
@@ -81,9 +81,9 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
     <!-- HOME -->
     <section id="home" class="page">
       <h1>Ogheneruemu Peter Ejegbavwo</h1>
-      <p class="subtitle">Mechanical engineer · Bayesian networks for engineering design</p>
+      <p class="subtitle">Mechanical engineer · Aerospace Design Engineer (future goal)</p>
 
-      <p>I am a mechanical engineer from Nigeria. I am interested in aerospace design and manufacturing in general, and how probabilistic graphical models, especially Bayesian networks, can help engineers make design decisions when the information they have is limited or uncertain. I graduated with First-Class Honours from the University of Ibadan. For my final year project, I designed and built a small solar-powered aircraft (a low-altitude long-endurance, or LALE, UAV) from off-the-shelf parts and locally available materials.</p>
+      <p>I am a mechanical engineer from Nigeria. I am interested in aerospace design and manufacturing, and how probabilistic graphical models—especially Bayesian networks—can help engineers make design decisions when information is limited or uncertain. I graduated with First-Class Honours from the University of Ibadan. For my final year project, I designed and built a small solar-powered aircraft (a low-altitude long-endurance, or LALE, UAV) from off-the-shelf parts and locally available materials.</p>
       <p>That project taught me a lot. I learned how much a design depends on the parts you can actually buy, and how hard it is to turn a design on paper into a real aircraft. Building it was my biggest hurdle, and it is why I am interested in manufacturing as well as design. Looking back at the project, I also saw the importance of iteration in a sizing method. I had run mine only once, so later results never fed back into earlier choices, and problems with the weight, power and balance went unnoticed.</p>
       <p>Since 2024, I have been working remotely on Bayesian networks for creating synthetic populations in regions with little data, now with Dr Grace Kagho (ETH Zurich). This led to a co-authored paper at the 17th World Conference on Transport Research (WCTR 2026). I am now looking for a postgraduate research position where I can bring these interests together: <a href="#research">using Bayesian networks to support design under uncertainty</a>.</p>
       <p>Alongside research, I work at the Nigeria Revenue Service, where I build Python tools and AI agents that make audit work faster.</p>
@@ -121,7 +121,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
       <div class="card">
         <p class="small" style="margin:0">Featured project</p>
         <h3 style="margin:4px 0 6px">A solar-powered LALE UAV, and what reviewing it taught me</h3>
-        <p style="margin:0">A small solar aircraft with a 2.7 m wingspan, sized around a limited number of solar cells for the worst month of the year. Returning back to the project, I corrected the endurance estimate, found where the build and the balance went wrong, and wrote a revised design method. <a href="#projects">Read the write-up →</a></p>
+        <p style="margin:0">A small solar aircraft with a 2.7 m wingspan, sized around a limited number of solar cells for the worst month of the year. Looking back at the work later, I corrected the endurance estimate, found where the build and the balance went wrong, and wrote and coded a revised design method. <a href="#projects">Read the write-up →</a></p>
       </div>
     </section>
 
@@ -130,7 +130,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
       <h1>Research</h1>
       <p class="subtitle">Probabilistic graphical models applied to engineering design</p>
 
-      <p>Most of a design's performance and cost are decided early, when the information is most limited. Probabilistic graphical models can be used to describe a design as a network of linked, uncertain quantities. This lets a designer combine physics equations with limited data and expert judgement, ask backward questions such as "Which designs are most likely to meet this requirement?", and see which links matter most. I want to apply these models to design, starting with small solar-powered aircraft.</p>
+      <p>Most of a design's performance and cost are decided early, when the information is most limited. Probabilistic graphical models describe a design as a network of linked, uncertain quantities. This lets a designer combine physics equations with limited data and expert judgement, ask backward questions such as "Which designs are most likely to meet this requirement?", and see which links matter most. I want to apply these models to design, starting with small solar-powered aircraft.</p>
 
       <h2>Proposed research: Bayesian networks for catalogue-based UAV design</h2>
       <p>Classic conceptual design gives exact "best" values, such as a particular battery capacity or motor rating, that often do not exist on the market. When an aircraft is built from commercial off-the-shelf (COTS) parts, as mine was, the designer has to choose from a list of real parts instead. The choices become separate options rather than smooth values, and the numbers on the datasheets are not always reliable.</p>
@@ -140,19 +140,19 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
         <li>Write down a catalogue-based design process that combines aircraft sizing, adapted solar (PV) sizing and the selection of off-the-shelf parts.</li>
         <li>Build a Bayesian network over this process, with the part choices as inputs and performance, such as endurance, as outputs.</li>
         <li>Use the network backwards to find the combinations of parts most likely to meet a requirement, and the quantities that matter most.</li>
-        <li>Compare the results with the usual approach of sizing first and then picking the nearest part from a catalogue, using Monte Carlo simulation.</li>
+        <li>Compare the results with the usual approach of sizing first and then picking the nearest part from a catalog, using Monte Carlo simulation.</li>
       </ol>
       <h3>Why Bayesian networks</h3>
       <ul>
-        <li><strong>Separate choices:</strong> a list of catalogue parts fits naturally into a Bayesian network.</li>
-        <li><strong>Backward reasoning:</strong> the network can answer "Which parts most likely give the endurance I need?"</li>
+        <li><strong>Separate choices:</strong> a list of catalog parts fits naturally into a Bayesian network.</li>
+        <li><strong>Backward reasoning:</strong> the network can answer "which parts most likely give the endurance I need?"</li>
         <li><strong>Limited data:</strong> it can combine a small amount of data with expert knowledge.</li>
         <li><strong>Easy to read:</strong> it shows which links drive the risk in a design.</li>
       </ul>
       <h3>Approach</h3>
       <p>The physics comes from my <a href="#projects">revised sizing method</a>, which writes every step of the sizing (requirements, wing geometry, mass, aerodynamics, propulsion, solar energy and battery charge) as clear equations. Those equations give the structure of the network. A database of solar cells, batteries, motors and propellers, with ranges on their datasheet values, supplies the part choices. I plan to build the network in Python using pgmpy, with a case study under Nigerian sunlight conditions.</p>
 
-     <h2>Related planned work</h2>
+      <h2>Related planned work</h2>
       <div class="card">
         <h3>How close does an iterative sizing method come to full optimisation?</h3>
         <p>My 2023 aircraft was sized in a single pass, with no checking back. I have since revised the method so that it repeats in a closed loop until the numbers agree, following the discrete, iterative approach described by Noth. This study asks how close the revised method's designs come to those from full multidisciplinary design optimisation (MDO), and when the simpler method is good enough. It would run both methods on the same problem (MDO in OpenMDAO), check them against published aircraft such as Sky-Sailor and AtlantikSolar, and use Monte Carlo sampling over the least certain inputs to see how reliable each design is. The 2023 single-pass result gives a baseline for how much the iteration itself gains.</p>
@@ -182,7 +182,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
       <h1>A solar-powered LALE UAV: the 2023 build and a later review</h1>
       <p class="subtitle">Final year project · University of Ibadan · 2022 – 2023 · Supervisor: Dr Moses Omolayo Petinrin</p>
 
-      <p>This page describes my final year project and a review I did of it later. It is a record of what I did, what I found when I reviewed the work, and what I would carry into future work. Some of what I found changes part of what I concluded in 2023, so the 2023 numbers are labelled as original estimates and the corrected values are given separately.</p>
+      <p>This page describes my final year project and a review I did of it later. It is a record of what I did, what I found when I looked back, and what I would carry into future work. Some of what I found changes part of what I concluded in 2023, so the 2023 numbers are labelled as original estimates and the corrected values are given separately.</p>
 
       <figure>
         <img src="images/uav-render.jpg" alt="Rendered view of the solar UAV" onerror="this.closest('figure').remove()">
@@ -192,8 +192,8 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
       <div class="stats">
         <div class="stat"><b>2.7 m</b><span>wingspan, set by 20 solar cells</span></div>
         <div class="stat"><b>1.6 kg</b><span>wing cube loading estimate, within 2.5% of the mass budget</span></div>
-        <div class="stat"><b>5–7 h</b><span>corrected endurance at the 2023 load (thesis: ~10 h)</span></div>
-        <div class="stat"><b>~1.8–2×</b><span>solar-plus-battery vs battery-only endurance at equal mass</span></div>
+        <div class="stat"><b>~6 h</b><span>revised flight-time estimate in August, with a battery reserve (thesis: ~10 h)</span></div>
+        <div class="stat"><b>~1.4×</b><span>solar-plus-battery vs battery-only flight time at equal mass</span></div>
       </div>
 
       <h2>The problem</h2>
@@ -235,7 +235,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
       <h2>Flight test</h2>
       <p>The first flight test was meant as a preliminary check, to see whether the build was heading in the right direction. I left the solar cells and the MPPT (the solar charge controller) off to protect them. I was also having trouble getting the Matek flight controller to work with the aircraft at the time, so I bypassed it, connected the servos and battery straight to the SIYI radio receiver, and flew by hand control. This meant there was no autopilot and no flight logs. Before launch, the aircraft tipped tail-down when I balanced it by hand under the wing, so I added an aluminium rod of up to about 130 g in the nose. When I launched it by hand, it nosedived.</p>
       <p>The crashes damaged the airframe, and the tail boom, which I had not been able to attach firmly, made repairs and further tests harder still. I did not have the resources to build a second airframe, so the aircraft never flew with the solar system fitted. Turning the design into a real aircraft was my biggest hurdle, and without a second build there was no chance to learn from the first test and try again.</p>
-      <p>Looking back, I can see the likely reason for the nosedive. I had checked the balance of the whole aircraft in XFLR5 for the planned weights, and it was sound. The neutral point was at 74% of the chord and the centre of gravity at 43%, giving a static margin of about 31%. It would fly steadily at about 8.9 m/s, close to my planned cruise speed of 8.5 m/s. This was about twice as stable as usual, but it worked. What I did not do was carry this through to the full aircraft I actually flew. The flown aircraft was different from the model: the solar parts were off, the flight controller was bypassed, and nose weight was added, and I did not work out how these changes moved the balance. I balanced it by hand at a point under the wing that I did not measure. If that point was near the common rule of thumb of 25–33% of the chord, which does not allow for this aircraft's unusually large tail, the plane ended up nose-heavy, with its centre of gravity too far forward. It would then have wanted to fly at roughly 10–11 m/s, faster than a hand launch of 6–8 m/s, so it would dip its nose to pick up speed. The extra weight also made the motor work harder, and a tail that could wobble could not hold the angle the design depended on. The centre of gravity was not measured, and no flight logs exist, so this remains the most likely explanation rather than a confirmed one.</p>
+      <p>Looking back, I can see the likely reason for the nosedive. I had checked the balance of the whole aircraft in XFLR5 for the planned weights, and it was sound. The neutral point was at 74% of the chord and the centre of gravity at 43%, giving a static margin of about 31%. It would fly steadily at about 8.9 m/s, close to my planned cruise speed of 8.5 m/s. This was about twice as stable as usual, but it worked. What I did not do was carry this through to the full aircraft I actually flew. The flown aircraft was different from the model: the solar parts were off, the flight controller was bypassed and nose weight was added, and I did not work out how these changes moved the balance. I balanced it by hand at a point under the wing that I did not measure. If that point was near the common rule of thumb of 25–33% of the chord, which does not allow for this aircraft's unusually large tail, the plane ended up nose-heavy, with its centre of gravity too far forward. It would then have wanted to fly at roughly 10–11 m/s, faster than a hand launch of 6–8 m/s, so it would dip its nose to pick up speed. The extra weight also made the motor work harder, and a tail that could wobble could not hold the angle the design depended on. My revised model adds two supporting points: without the solar parts, the aircraft's natural balance point was about half-way along the chord, so it would indeed feel tail-heavy at the rule-of-thumb point, and the motor and propeller were marginal for thrust at flying speed. The centre of gravity was not measured and no flight logs exist, so this remains the most likely explanation rather than a confirmed one.</p>
 
       <figure>
         <img src="images/flight-test.jpg" alt="Hand launch of the solar UAV during flight testing" onerror="this.closest('figure').remove()">
@@ -243,35 +243,37 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:28px;border-t
       </figure>
 
       <h2>Looking back: what I got wrong</h2>
-      <p>Reviewing the thesis, these are the main issues I found, and how the revised method deals with each one.</p>
+      <p>Later, I went back over every step of the thesis. These are the main issues I found, and how the revised method deals with each one.</p>
       <table>
         <tr><th>Issue</th><th>What happened</th><th>Revised approach</th></tr>
-        <tr><td>Sizing done in one pass</td><td>Results never fed back into earlier choices.</td><td>A loop that repeats until the weight settles and every check passes, as in Noth's step-by-step method.</td></tr>
+        <tr><td>Sizing done in one pass</td><td>Results never fed back into earlier choices.</td><td>A loop that repeats until the weight settles, with every check reported and fixed, as in Noth's step-by-step method.</td></tr>
         <tr><td>Objective not fully explored</td><td>My aim was to find how much flight time 20 cells could give in the worst month (August, using 20 years of measured Ibadan data) and compare it with batteries alone. But I worked out the flight time for one design only, did not keep a battery reserve, and did not compare the two at the same weight.</td><td>The aim and the worst-month design point are kept. The method looks for the most flight time with a reserve, and compares solar-plus-battery with battery-only at the same weight.</td></tr>
         <tr><td>Balance not carried through to the full aircraft</td><td>My XFLR5 balance check for the planned weights was sound (static margin about 31%, steady flight at about 8.9 m/s) but was not in the thesis. The flown aircraft differed from the model and was balanced by hand at an unmeasured point, with up to 130 g in the nose, probably leaving the centre of gravity well forward.</td><td>The centre of gravity is set from the neutral point and a 10–15% static margin, with the tail angle chosen to fly steadily at the design speed. The balance is checked for every loading, including test loadings, and recorded on the aircraft as flown.</td></tr>
         <tr><td>Build and first test</td><td>The build was less precise than the model, the tail boom could not be attached firmly, and the flight controller had to be bypassed. So the first test could not show how the design itself performed, and it left no flight data.</td><td>A future build would be tested in stages (glide tests, then powered flights with logging), with secure joints, before the expensive solar parts are fitted.</td></tr>
-        <tr><td>Endurance estimate</td><td>I treated the whole day's solar energy as if it could be used at any time, and worked out the battery backup for a 5.5 W load instead of the real 21 W.</td><td>A simulation of the battery's charge through the day, with the sunlight rising and falling. At the 2023 power estimate, flight time comes to about 5–7 h rather than ~10 h.</td></tr>
+        <tr><td>Endurance estimate</td><td>I treated the whole day's solar energy as if it could be used at any time, and worked out the battery backup for a 5.5 W load instead of the real 21 W.</td><td>A simulation of the battery's charge through the day, with the sunlight rising and falling, a battery reserve and the climb included. For the 2023 aircraft this gives about 6 h rather than ~10 h.</td></tr>
         <tr><td>Optimistic inputs</td><td>I assumed the servos drew 375 mA each all the time, a very clean aircraft (C<sub>D0</sub> = 0.02, e = 0.9), and efficiencies meant for high-end parts.</td><td>Realistic average currents, C<sub>D0</sub> of 0.03–0.04 with e = 0.8, and efficiencies worked out at real operating points.</td></tr>
         <tr><td>Airframe mass</td><td>Noth's model predicted 0.51 kg, but the built airframe weighed 0.871 kg, and the cells were counted twice.</td><td>A weight build-up based on weighing pieces made the same way as the real aircraft.</td></tr>
-        <tr><td>Cell coverage</td><td>My target of covering 70% of the wing could not be met with one row of cells, and my area formula multiplied by 1.7 where it should have divided by 0.7.</td><td>The chord calculation is written out in full, and the coverage is checked against what the layout allows.</td></tr>
+        <tr><td>Cell coverage</td><td>My target of covering 70% of the wing could not be met with one row of cells, and my area formula multiplied by 1.7 where it should have been divided by 0.7.</td><td>The chord calculation is written out in full, and the coverage is checked against what the layout allows.</td></tr>
         <tr><td>Missing checks</td><td>No spar sizing, and the motor and propeller were not matched at cruise and launch speeds.</td><td>Spar sizing with a limit on wing bending, and the motor and propeller checked at real flight speeds.</td></tr>
       </table>
 
       <h2>Corrected findings</h2>
+      <p>I ran the revised method in Python for the 2023 aircraft, with a 10% battery reserve and the climb included. All of its verification tests pass.</p>
       <ul>
-        <li><strong>Flight time:</strong> about 5 to 7 hours at the 2023 power estimate, depending on the solar assumptions, rather than the ~10 hours in the thesis. The full revised model also works out the power again, so its answer depends on assumed motor and electronics inputs.</li>
-        <li><strong>Solar-plus-battery against battery-only (thesis Objective 3):</strong> I did not show this properly in 2023. Swapping the solar parts for batteries of the same weight suggests the solar version flies about 1.8 to 2 times longer.</li>
-        <li><strong>Where to focus effort (thesis Objective 4):</strong> for this aircraft, the power used by the electronics and the weight of the airframe matter more than the efficiency of the solar cells.</li>
+        <li><strong>Flight time:</strong> about 6 hours in August with the 2023 battery, if the servos draw a realistic average current. With the thesis's assumption that every servo draws 375 mA all the time, it falls to about 2 hours. Either way, not the ~10 hours in the thesis. The best design the model finds with 20 cells, using a larger battery, flies about 7 hours.</li>
+        <li><strong>Solar-plus-battery against battery-only (thesis Objective 3):</strong> at the same weight, the solar version flies about 1.4 times longer with realistic servo current. With the thesis's servo assumption it flies less long, about 0.7 times, because the 428 g of solar hardware, including a 208 g MPPT rated for 300 W, far more than the cells could supply, outweighs the energy it adds at that load. Solar pays for itself only when the load is low and the solar hardware is light.</li>
+        <li><strong>Where to focus effort (thesis Objective 4):</strong> the biggest realistic gain is on the load side. Correcting the servo current alone takes the flight time from about 2 hours to about 6. For equal 10% changes, the solar chain (cell efficiency, MPPT efficiency and sunlight) and motor efficiency matter most.</li>
+        <li><strong>Motor and propeller:</strong> a simple check suggests the 360 kV motor and 17 × 5.5 propeller on a 3-cell battery cannot spin fast enough to push the aircraft at its cruise speed. Propeller data would be needed to confirm this, but it fits the launch failure.</li>
       </ul>
       <div class="note">
-        These corrected values rest partly on assumed inputs and hand calculations (listed in Section 11.1 of the review document), such as cell temperature effects, MPPT efficiency and average servo current. They are estimates rather than measured results.
+        These values are estimates. They rest partly on assumed inputs (listed in Section 11.1 of the review document), such as cell temperature effects, MPPT efficiency, motor constants and average servo current, and the propeller check uses a simple rule rather than measured propeller data.
       </div>
 
       <h2>Revised methodology</h2>
-      <p>From the review I wrote a revised sizing method in 14 parts, with every equation written out so it can be put into code. It keeps what worked in 2023: fixing the layout first, designing for the worst month, letting the cells set the wing, and using wing cube loading for the first weight estimate. It adds what was missing: a clear objective, balance and trim, wing structure, motor and propeller matching, a simulation of solar energy and battery charge through the day, a loop that repeats until everything agrees, a fair comparison with battery-only flight, and a staged testing approach for any future build. It is still a simple method for quick prototyping, and its equations are also the starting point for my <a href="#research">proposed Bayesian network research</a>.</p>
+      <p>From the review I wrote a revised sizing method in 14 parts, with every equation written out so it can be put into code, and I coded it in Python with tests that check it against hand-worked values. It keeps what worked in 2023: fixing the layout first, designing for the worst month, letting the cells set the wing, and using wing cube loading for the first weight estimate. It adds what was missing: a clear objective, balance and trim, wing structure, motor and propeller matching, a simulation of solar energy and battery charge through the day, a loop that repeats until everything agrees, a fair comparison with battery-only flight, and a staged testing approach for any future build. It is still a simple method for quick prototyping, and its equations are also the starting point for my <a href="#research">proposed Bayesian network research</a>.</p>
 
       <div class="note">
-        <strong>Lessons.</strong> A sizing method needs a clear objective that every pass is checked against, and its results need to feed back into earlier choices. One pass can look complete while hiding mistakes. Balance should be set from the neutral point and a target static margin, not from a rule of thumb, especially when the tail is unusually large, and the centre of gravity of the aircraft as flown should be measured and recorded. Turning a design on paper into a real aircraft is a skill of its own, and building and testing in steps needs the resources to try again. And a simple model is only as good as the numbers you put into it.
+        <strong>Lessons.</strong> A sizing method needs a clear objective that every pass is checked against, and its results need to feed back into earlier choices. One pass can look complete while hiding mistakes. Balance should be set from the neutral point and a target static margin, not from a rule of thumb, especially when the tail is unusually large, and the centre of gravity of the aircraft as flown should be measured and recorded. Turning a design on paper into a real aircraft is a skill of its own, and building and testing in steps needs the resources to try again. And a simple model is only as good as the numbers you put into it: in my case, one assumption about servo current changed the flight time threefold.
       </div>
 
       <h2>Tools</h2>
